@@ -1,0 +1,72 @@
+.footer {
+    background-color: var(--secondary-color);
+    color: var(--text-light);
+    padding: 4rem 0 1rem;
+    margin-top: 4rem;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.5fr;
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.footer-brand .logo {
+    color: var(--text-light);
+    margin-bottom: 1rem;
+}
+
+.footer-desc {
+    color: #a0a0a0;
+    max-width: 300px;
+}
+
+.footer-links h3,
+.footer-newsletter h3 {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+    color: var(--text-light);
+}
+
+.footer-links ul li {
+    margin-bottom: 0.75rem;
+}
+
+.footer-links a {
+    color: #a0a0a0;
+    transition: var(--transition);
+}
+
+.footer-links a:hover {
+    color: var(--primary-color);
+}
+
+.newsletter-form {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.newsletter-form input {
+    flex: 1;
+    padding: 0.75rem;
+    border-radius: var(--radius-md);
+    border: none;
+    background: #404040;
+    color: white;
+}
+
+.footer-bottom {
+    border-top: 1px solid #404040;
+    padding-top: 1.5rem;
+    text-align: center;
+    color: #707070;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+}

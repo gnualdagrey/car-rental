@@ -1,0 +1,84 @@
+.help-page {
+    margin-top: 4rem;
+    margin-bottom: 4rem;
+}
+
+.help-header {
+    text-align: center;
+    margin-bottom: 4rem;
+    background: var(--secondary-color);
+    color: white;
+    padding: 4rem 2rem;
+    border-radius: var(--radius-lg);
+}
+
+.help-header .section-title {
+    color: white;
+}
+
+.help-header .section-subtitle {
+    color: #ccc;
+    margin-bottom: 2rem;
+}
+
+.help-search {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    gap: 1rem;
+}
+
+.help-search input {
+    flex: 1;
+    padding: 1rem;
+    border-radius: var(--radius-md);
+    border: none;
+    font-size: 1rem;
+}
+
+.help-topics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+.topic-card {
+    background: white;
+    padding: 2rem;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    text-align: center;
+    transition: var(--transition);
+    cursor: pointer;
+}
+
+.topic-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+}
+
+.topic-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.topic-card h3 {
+    color: var(--text-dark);
+}
+
+.help-contact {
+    text-align: center;
+    padding: 3rem;
+    background: #f9f9f9;
+    border-radius: var(--radius-lg);
+}
+
+.help-contact h2 {
+    margin-bottom: 1rem;
+}
+
+.help-contact p {
+    color: var(--text-muted);
+    margin-bottom: 2rem;
+}

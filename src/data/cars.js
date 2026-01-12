@@ -1,0 +1,122 @@
+export const cars = [
+  {
+    id: 1,
+    name: "Toyota Vios",
+    type: "Sedan",
+    price: 2500,
+    image: "https://images.unsplash.com/photo-1590362891991-f776e747a588?q=80&w=2069&auto=format&fit=crop",
+    transmission: "Automatic",
+    seats: 5,
+    fuel: "Petrol",
+    unavailableDates: [],
+    description: "The Toyota Vios is the Philippines' best-selling sedan. Reliable, fuel-efficient, and comfortable, it's the perfect choice for city driving and road trips alike."
+  },
+  {
+    id: 2,
+    name: "Toyota Fortuner",
+    type: "SUV",
+    price: 4500,
+    image: "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?q=80&w=2070&auto=format&fit=crop",
+    transmission: "Automatic",
+    seats: 7,
+    fuel: "Diesel",
+    unavailableDates: [],
+    description: "Conquer any road with the Toyota Fortuner. This rugged SUV offers powerful performance, a spacious interior for 7, and premium features for a comfortable ride."
+  },
+  {
+    id: 3,
+    name: "Mitsubishi Montero Sport",
+    type: "SUV",
+    price: 4500,
+    image: "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?q=80&w=2071&auto=format&fit=crop",
+    transmission: "Automatic",
+    seats: 7,
+    fuel: "Diesel",
+    unavailableDates: [],
+    description: "The Mitsubishi Montero Sport combines style and substance. With its advanced safety features and smooth ride, it's an excellent choice for family adventures."
+  },
+  {
+    id: 4,
+    name: "Toyota Hiace Grandia",
+    type: "Van",
+    price: 6000,
+    image: "https://images.unsplash.com/photo-1559416523-140ddc3d238c?q=80&w=2070&auto=format&fit=crop",
+    transmission: "Automatic",
+    seats: 12,
+    fuel: "Diesel",
+    unavailableDates: [],
+    description: "Need space? The Toyota Hiace Grandia offers ample room for 12 passengers and luggage. Perfect for group tours, corporate events, and family reunions."
+  },
+  {
+    id: 5,
+    name: "Nissan Navara",
+    type: "Pickup",
+    price: 4000,
+    image: "https://images.unsplash.com/photo-1566008885218-90abf9200ddb?q=80&w=2000&auto=format&fit=crop",
+    transmission: "Automatic",
+    seats: 5,
+    fuel: "Diesel",
+    unavailableDates: [],
+    description: "The Nissan Navara is built for work and play. With its smart technology and tough suspension, it delivers a comfortable ride even on the roughest terrain."
+  },
+  {
+    id: 6,
+    name: "Ford Mustang",
+    type: "Sports",
+    price: 15000,
+    image: "https://images.unsplash.com/photo-1584345604476-8ec5e12e42dd?q=80&w=2070&auto=format&fit=crop",
+    transmission: "Automatic",
+    seats: 4,
+    fuel: "Petrol",
+    unavailableDates: [],
+    description: "Experience American muscle on Philippine roads. The Ford Mustang turns heads with its iconic design and powerful engine. Rent it for a special occasion or a thrilling drive."
+  },
+  {
+    id: 7,
+    name: "Toyota Alphard",
+    type: "Luxury",
+    price: 12000,
+    image: "https://images.unsplash.com/photo-1632245889029-e406faaa34cd?q=80&w=1974&auto=format&fit=crop",
+    transmission: "Automatic",
+    seats: 7,
+    fuel: "Petrol",
+    unavailableDates: [],
+    description: "Travel in first-class comfort with the Toyota Alphard. Featuring captain's seats and a quiet cabin, it's the ultimate luxury van for VIPs and executives."
+  },
+  {
+    id: 8,
+    name: "Honda City",
+    type: "Sedan",
+    price: 2800,
+    image: "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?q=80&w=2070&auto=format&fit=crop",
+    transmission: "Automatic",
+    seats: 5,
+    fuel: "Petrol",
+    unavailableDates: [],
+    description: "The Honda City offers a sporty design and a spacious interior. It's a smart choice for those who want a stylish and practical sedan for city driving."
+  },
+  {
+    id: 9,
+    name: "Hyundai Starex",
+    type: "Van",
+    price: 5500,
+    image: "https://images.unsplash.com/photo-1619767886558-efdc259cde1a?q=80&w=2070&auto=format&fit=crop",
+    transmission: "Automatic",
+    seats: 10,
+    fuel: "Diesel",
+    unavailableDates: [],
+    description: "The Hyundai Starex is a favorite for families and businesses. Reliable and spacious, it provides a comfortable journey for everyone on board."
+  },
+  {
+    id: 10,
+    name: "Suzuki Jimny",
+    type: "SUV",
+    price: 3500,
+    image: "https://images.unsplash.com/photo-1601362840469-51e4d8d58785?q=80&w=2070&auto=format&fit=crop",
+    transmission: "Automatic",
+    seats: 4,
+    fuel: "Petrol",
+    unavailableDates: [],
+    description: "Small but mighty. The Suzuki Jimny is a compact 4x4 that's ready for adventure. Its unique retro styling and off-road capability make it a fun choice."
+  }
+];
